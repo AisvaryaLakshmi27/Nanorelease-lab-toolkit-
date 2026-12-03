@@ -132,8 +132,9 @@ tests/             30 tests    benchmarks/   interval-coverage measurement
 
 ## About the author
 
-<!-- Write 3 sentences in your own words: your nanomedicine research in Taiwan (2025-26), what
-     you tested in microbial and mammalian cell culture, and why you built this. -->
+**Aisvarya Lakshmi Ganesan** — B.Tech in Biotechnology (Karpagam Academy of Higher Education, 2026) and former TEEP research intern at National Chung Cheng University (NCCU). I worked on nanoparticles tested in mammalian cell culture, and built this toolkit to make nanorelease analysis reproducible.
+
+- **Email:** aisvaryalakshmi2705@gmail.com
 
 ## License
 
