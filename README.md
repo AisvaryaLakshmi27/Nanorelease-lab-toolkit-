@@ -4,7 +4,7 @@
 Fit drug-release kinetics, design pH-triggered release, compare free drug against the nanoparticle
 formulation in cell culture, and get a **reproducibility receipt** for every number.
 
-[![CI](https://github.com/YOUR-USERNAME/nanorelease-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR-USERNAME/nanorelease-lab/actions)
+[![CI](https://github.com/AisvaryaLakshmi27/nanorelease-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/AisvaryaLakshmi27/nanorelease-lab/actions)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen) ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 
 <!-- Add a screenshot after you run `make serve`: docs/dashboard.png -->
