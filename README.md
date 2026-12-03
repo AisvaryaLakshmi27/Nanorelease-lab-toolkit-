@@ -49,7 +49,7 @@ Without make (Windows):
 python -m unittest discover -s tests -v
 python -m nanorelease demo
 python -m nanorelease serve --port 8765
-
+```
 Analyse your own data from the command line:
 
 ```bash
