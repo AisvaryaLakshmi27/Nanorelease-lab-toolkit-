@@ -44,6 +44,11 @@ pip install -e .            # zero third-party dependencies
 python -m nanorelease demo  # full pipeline in the terminal
 python -m nanorelease serve # open http://127.0.0.1:8765
 ```
+Without make (Windows):
+```cmd
+python -m unittest discover -s tests -v
+python -m nanorelease demo
+python -m nanorelease serve --port 8765
 
 Analyse your own data from the command line:
 
