@@ -37,7 +37,7 @@ nanorelease lab fixes all three, with no dependencies and a UI you can open in o
 ## Try it in 30 seconds
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/nanorelease-lab
+git clone https://github.com/AisvaryaLakshmi27/nanorelease-lab
 cd nanorelease-lab
 pip install -e .            # zero third-party dependencies
 
